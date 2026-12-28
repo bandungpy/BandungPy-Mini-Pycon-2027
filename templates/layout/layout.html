@@ -3,12 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Full Stack Python</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     {% block head %}{% endblock %}
   </head>
   <body hx-boost="true" hx-ext="head-support">
+    {% include "partials/navbar.html" %}
     {% block content %}{% endblock %}
+    {% include "partials/footer.html" %}
     <script src="/static/htmx.min.js" defer></script>
     <script src="/static/htmx-ext-head-support.min.js" defer></script>
+    <script src="/static/scripts/language.js" defer></script>
   </body>
 </html>

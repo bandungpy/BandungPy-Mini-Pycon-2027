@@ -1,0 +1,159 @@
+.coc-main {
+  width: min(850px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 46px 0 100px;
+}
+
+.coc-heading {
+  max-width: 700px;
+  margin: 0 auto 34px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 36px;
+  color: #64708e;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--secondary-color);
+}
+
+.back-link span:first-child {
+  font-size: 17px;
+}
+
+.coc-heading .eyebrow {
+  margin-bottom: 15px;
+}
+
+.coc-heading h1 {
+  margin: 0;
+  color: var(--secondary-color);
+  font-family: var(--font-display);
+  font-size: clamp(44px, 7vw, 68px);
+  font-weight: 700;
+  letter-spacing: -3.4px;
+  line-height: 1.08;
+}
+
+.coc-intro {
+  max-width: 620px;
+  margin: 17px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.coc-card {
+  position: relative;
+  padding: 46px 54px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 18px 55px rgb(32 54 117 / 6%);
+}
+
+.coc-card-mark {
+  position: absolute;
+  top: 35px;
+  right: 42px;
+  color: #f0c760;
+  font-size: 27px;
+}
+
+.coc-card h2 {
+  margin: 32px 0 10px;
+  color: var(--secondary-color);
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.coc-card h2:first-of-type {
+  margin-top: 0;
+}
+
+.coc-card p {
+  margin: 0 0 15px;
+  color: #56617f;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.coc-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-top: 29px;
+  padding: 17px 18px;
+  border: 1px solid #e4eaff;
+  border-radius: 12px;
+  background: #f4f6ff;
+}
+
+.coc-contact-icon {
+  margin-right: 5px;
+  color: var(--secondary-color);
+  font-size: 17px;
+}
+
+.coc-contact p {
+  margin: 0;
+  color: #4c587b;
+  font-size: 12px;
+}
+
+.coc-contact a {
+  color: var(--secondary-color);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .coc-main {
+    width: calc(100% - 36px);
+    padding-top: 34px;
+    padding-bottom: 68px;
+  }
+
+  .back-link {
+    margin-bottom: 28px;
+  }
+
+  .coc-heading h1 {
+    letter-spacing: -2.4px;
+  }
+
+  .coc-intro {
+    font-size: 14px;
+  }
+
+  .coc-card {
+    padding: 34px 22px;
+    border-radius: 16px;
+  }
+
+  .coc-card-mark {
+    top: 24px;
+    right: 22px;
+    font-size: 21px;
+  }
+
+  .coc-card h2 {
+    font-size: 21px;
+  }
+
+  .coc-card p {
+    font-size: 13px;
+  }
+}

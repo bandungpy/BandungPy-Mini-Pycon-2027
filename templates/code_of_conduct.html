@@ -1,0 +1,41 @@
+{% extends "layout/layout.html" %}
+
+{% block head %}
+  <title>Code of Conduct — BandungPy Mini Pycon 2027</title>
+  <meta name="description" content="The Code of Conduct for BandungPy Mini Pycon 2027." />
+  <link rel="stylesheet" href="/static/styles/styles.css" />
+  <link rel="stylesheet" href="/static/styles/code_of_conduct.css" />
+{% endblock %}
+
+{% block content %}
+  <main class="coc-main">
+    <section class="coc-heading">
+      <a class="back-link" href="/">
+        <span aria-hidden="true">←</span>
+        <span data-en="Back to home" data-id="Kembali ke beranda">Back to home</span>
+      </a>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> BANDUNGPY MINI PYCON · 2027</p>
+      <h1 data-en="Code of Conduct" data-id="Kode Etik">Code of Conduct</h1>
+      <p class="coc-intro" data-en="A welcoming community starts with respect. These guidelines help make the event a safe and enjoyable place for everyone." data-id="Komunitas yang ramah berawal dari rasa saling menghormati. Panduan ini membantu menjadikan acara yang aman dan menyenangkan bagi semua orang.">
+        A welcoming community starts with respect. These guidelines help make the event a safe and enjoyable place for everyone.
+      </p>
+    </section>
+
+    <article class="coc-card">
+      <div class="coc-card-mark" aria-hidden="true">✳</div>
+      {% for block in blocks %}
+        {% if block.section %}
+          <h2 data-en="{{ block.section }}">{{ block.section }}</h2>
+        {% endif %}
+        {% for index in range(block.en | length) %}
+          <p data-en="{{ block.en[index] }}" data-id="{{ block.id[index] }}">{{ block.en[index] }}</p>
+        {% endfor %}
+      {% endfor %}
+      <div class="coc-contact">
+        <span class="coc-contact-icon" aria-hidden="true">✉</span>
+        <p data-en="For Code of Conduct concerns, contact" data-id="Untuk menyampaikan kekhawatiran terkait Kode Etik, hubungi">For Code of Conduct concerns, contact</p>
+        <a href="mailto:pycon-coc@python.or.id">pycon-coc@python.or.id</a>
+      </div>
+    </article>
+  </main>
+{% endblock %}

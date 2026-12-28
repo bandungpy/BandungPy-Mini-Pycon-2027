@@ -16,7 +16,7 @@ from repository.todo import (
     update_todo,
 )
 
-router = APIRouter(prefix="/todo", tags=["todo"])
+router = APIRouter(prefix="/example/todo", tags=["todo"])
 
 NOT_FOUND_DETAIL = "Todo not found"
 

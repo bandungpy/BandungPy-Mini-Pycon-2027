@@ -1,16 +1,143 @@
 {% extends "layout/layout.html" %}
 
 {% block head %}
-  <title>Full Stack Python</title>
+  <title>BandungPy Mini Pycon 2027 — Ngarumpy</title>
+  <meta
+    name="description"
+    content="Ngarumpy: BandungPy Mini Pycon, a day to learn, share, and meet the Python community in Bandung."
+  />
   <link rel="stylesheet" href="/static/styles/styles.css" />
   <link rel="stylesheet" href="/static/styles/index.css" />
 {% endblock %}
 
 {% block content %}
-<main class="home-main">
-  <h1>Full Stack Python Workshop</h1>
-  <p>A simple FastAPI + HTMX app.</p>
-  <a class="counter-link" href="/counter">Counter</a>
-  <a class="todo-link" href="/todo">Todo</a>
-</main>
+  <main>
+    <!-- Hero -->
+    <section class="hero content-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> BandungPy Mini Pycon · 2027</p>
+        <h1 id="hero-title">Ngarumpy<span class="hero-period">.</span></h1>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#location">
+            <span data-en="Save the date" data-id="Catat tanggalnya">Save the date</span>
+            <span aria-hidden="true">↘</span>
+          </a>
+          <time class="hero-date" datetime="2027-06-26">
+            <span aria-hidden="true">◷</span>
+            <span data-en="26 June 2027" data-id="26 Juni 2027">26 June 2027</span>
+          </time>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-note note-top" data-en="Ideas welcome" data-id="Semua ide diterima">Ideas welcome</div>
+        <img
+          class="discussion-illustration"
+          src="/static/images/discussion.svg"
+          alt="A group of Python community members sharing ideas around a table"
+        />
+        <div class="hero-visual-note note-bottom"><span aria-hidden="true">●</span> Bandung, Indonesia</div>
+      </div>
+      <a class="scroll-cue" href="#location">
+        <span data-en="Scroll to explore" data-id="Gulir untuk menjelajah">Scroll to explore</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- Location & Date -->
+    <section class="event-section content-width" id="location" aria-labelledby="location-title">
+      <div class="section-heading">
+        <p class="eyebrow section-kicker"><span class="eyebrow-dot"></span> <span data-en="Location & Venue" data-id="Lokasi & Venue">Location & Date</span></p>
+        <h2 id="location-title" data-en="Meet us in Bandung." data-id="Sampai jumpa di Bandung.">Meet us in Bandung.</h2>
+      </div>
+      <div class="event-grid">
+        <div class="venue-placeholder" aria-label="Venue coming soon">
+          <div class="venue-placeholder-inner">
+            <span class="venue-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="7" y="9" width="34" height="30" rx="4" stroke="currentColor" stroke-width="2" />
+                <circle cx="18" cy="19" r="3" stroke="currentColor" stroke-width="2" />
+                <path d="m10 34 10-9 7 6 5-5 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span data-en="Venue coming soon" data-id="Lokasi segera hadir">Venue coming soon</span>
+          </div>
+          <span class="venue-sticker" aria-hidden="true">📍</span>
+        </div>
+        <div class="event-facts">
+          <article class="fact-card">
+            <span class="fact-icon fact-icon-blue" aria-hidden="true">⌖</span>
+            <div>
+              <p class="fact-label" data-en="WHERE" data-id="LOKASI">WHERE</p>
+              <h3 data-en="Bandung, Indonesia" data-id="Bandung, Indonesia">Bandung, Indonesia</h3>
+              <p class="fact-note" data-en="Venue to be announced" data-id="Lokasi akan diumumkan">Venue to be announced</p>
+            </div>
+            <span class="fact-status" data-en="TBA" data-id="Segera">TBA</span>
+          </article>
+          <article class="fact-card">
+            <span class="fact-icon fact-icon-yellow" aria-hidden="true">◷</span>
+            <div>
+              <p class="fact-label" data-en="WHEN" data-id="WAKTU">WHEN</p>
+              <h3>
+                <time datetime="2027-06-26">
+                  <span data-en="26 June 2027" data-id="26 Juni 2027">26 June 2027</span>
+                </time>
+              </h3>
+              <p class="fact-note" data-en="Save the date" data-id="Catat tanggalnya">Save the date</p>
+            </div>
+            <span class="fact-status date-status">2027</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call for Speaker -->
+    <section class="speaker-section" id="speakers" aria-labelledby="speaker-title">
+      <div class="speaker-inner content-width">
+        <div class="speaker-copy">
+          <p class="eyebrow speaker-kicker"><span class="eyebrow-dot"></span> <span data-en="Call for Speaker" data-id="Panggilan Pembicara">Call for Speaker</span></p>
+          <h2 id="speaker-title" data-en="Talk Format" data-id="Format Sesi">Talk Format</h2>
+          <p data-en="30 minutes related to python follow by Q&amp;A. We accept any expertise (App, Web, AI, Data Science, QA or Random stuff) and all skill levels (Beginner to Expert)" data-id="Sesi 30 menit seputar Python dilanjutkan dengan tanya jawab. Kami menerima berbagai bidang (App, Web, AI, Data Science, QA, atau topik lainnya) dan semua tingkat keahlian (Pemula hingga Ahli).">
+            30 minutes related to python follow by Q&amp;A. We accept any expertise (App, Web, AI, Data Science, QA or Random stuff) and all skill levels (Beginner to Expert)
+          </p>
+        </div>
+        <div class="speaker-cta">
+          <span class="cta-orbit" aria-hidden="true">✳</span>
+          <p data-en="CALL FOR SPEAKER" data-id="PANGGILAN PEMBICARA">CALL FOR SPEAKER</p>
+          <h3 data-en="Coming soon" data-id="Segera hadir">Coming soon</h3>
+          <button class="button button-light" type="button" disabled>
+            <span data-en="Opening soon" data-id="Segera dibuka">Opening soon</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contact-section content-width" id="contact" aria-labelledby="contact-title">
+      <div class="contact-heading">
+        <div>
+          <p class="eyebrow section-kicker"><span class="eyebrow-dot"></span> <span data-en="Contacts" data-id="Kontak">Contacts</span></p>
+          <h2 id="contact-title" data-en="Say hello." data-id="Sapa kami.">Say hello.</h2>
+        </div>
+        <p data-en="Follow the community or drop us a note. We’d love to hear from you." data-id="Ikuti komunitas atau kirim pesan. Kami senang mendengar kabarmu.">
+          Follow the community or drop us a note. We’d love to hear from you.
+        </p>
+      </div>
+      <div class="contact-grid">
+        {% for contact in contacts %}
+          <a class="contact-card" href="{{ contact.href }}" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">{{ contact.label }}</span>
+            <span class="contact-value">{{ contact.value }}</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="telegram-admins">
+        <span data-en="Need a hand? Talk to our Telegram admins:" data-id="Butuh bantuan? Hubungi admin Telegram kami:">Need a hand? Talk to our Telegram admins:</span>
+        {% for admin in telegram_admins %}
+          <a href="{{ admin.href }}" target="_blank" rel="noopener noreferrer">{{ admin.label }}</a>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
 {% endblock %}

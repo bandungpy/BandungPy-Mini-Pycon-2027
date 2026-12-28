@@ -19,7 +19,7 @@ async def todo_list_response(request: Request, session: AsyncSession) -> Respons
     )
 
 
-@router.get("/todo")
+@router.get("/example/todo")
 async def todo_page(
     request: Request,
     session: Annotated[AsyncSession, Depends(get_session)],
@@ -31,7 +31,7 @@ async def todo_page(
     )
 
 
-@router.post("/todo/add")
+@router.post("/example/todo/add")
 async def todo_add(
     request: Request,
     session: Annotated[AsyncSession, Depends(get_session)],
@@ -42,7 +42,7 @@ async def todo_add(
     return await todo_list_response(request, session)
 
 
-@router.post("/todo/{todo_id}/toggle")
+@router.post("/example/todo/{todo_id}/toggle")
 async def todo_toggle(
     request: Request,
     session: Annotated[AsyncSession, Depends(get_session)],
@@ -52,7 +52,7 @@ async def todo_toggle(
     return await todo_list_response(request, session)
 
 
-@router.post("/todo/{todo_id}/delete")
+@router.post("/example/todo/{todo_id}/delete")
 async def todo_delete(
     request: Request,
     session: Annotated[AsyncSession, Depends(get_session)],

@@ -2,9 +2,10 @@
 Here what I want you to prepare before starting the project
 
 ## Color Pallete
-- primary-color:
-- secondary-color:
-- font-family: default (browser default)
+- primary: #ffffff
+- secondary: #263F93
+- font-family: "Space Grotesk", sans-serif;
+
 
 if color pallete were empty ask the user to choose one of these options?
 - Show me recomended color combination
@@ -17,7 +18,7 @@ if color pallete were empty ask the user to choose one of these options?
 after choose the color update the color data on this file
 
 ## Database
-- database: {postgresql/sqlite/no database for now}
+- database: no database for now
 
 if database haven't been decide ask user what which database they want to use?
 if they choose postgresql ask the database connection, if they don't have just ask them to switch to sqlite

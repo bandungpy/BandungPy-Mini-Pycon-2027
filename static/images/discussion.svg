@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="table" x1="385" x2="815" y1="555" y2="741" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4462B5"/>
+      <stop offset="1" stop-color="#263F93"/>
+    </linearGradient>
+    <linearGradient id="shirt-blue" x1="254" x2="450" y1="343" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6078C3"/>
+      <stop offset="1" stop-color="#344F9E"/>
+    </linearGradient>
+    <linearGradient id="shirt-coral" x1="694" x2="898" y1="326" y2="593" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9A7D"/>
+      <stop offset="1" stop-color="#F17667"/>
+    </linearGradient>
+    <filter id="shadow" width="1.5" height="1.5" x="-.25" y="-.2" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="23"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="604" cy="749" fill="#263F93" fill-opacity=".12" filter="url(#shadow)" rx="315" ry="55"/>
+
+  <!-- Floating conversation notes -->
+  <g transform="rotate(-8 274 210)">
+    <rect width="204" height="90" x="160" y="165" fill="#fff" rx="24"/>
+    <path fill="#fff" d="m219 245-25 23 5-35 20 12Z"/>
+    <circle cx="197" cy="209" r="6" fill="#FF886E"/>
+    <rect width="82" height="8" x="214" y="205" fill="#D9E1F7" rx="4"/>
+    <rect width="120" height="8" x="197" y="226" fill="#E9EDF8" rx="4"/>
+  </g>
+  <g transform="rotate(7 876 189)">
+    <rect width="187" height="83" x="794" y="149" fill="#fff" rx="23"/>
+    <path fill="#fff" d="m831 220-17 30 1-35 16 5Z"/>
+    <circle cx="830" cy="190" r="6" fill="#FFD166"/>
+    <rect width="87" height="8" x="847" y="186" fill="#D9E1F7" rx="4"/>
+    <rect width="112" height="8" x="830" y="206" fill="#E9EDF8" rx="4"/>
+  </g>
+  <g transform="rotate(5 988 399)">
+    <rect width="92" height="49" x="940" y="372" fill="#FFD166" rx="15"/>
+    <path fill="#FFD166" d="m970 414-16 20 2-26 14 6Z"/>
+    <circle cx="967" cy="396" r="4" fill="#263F93"/>
+    <circle cx="984" cy="396" r="4" fill="#263F93"/>
+    <circle cx="1001" cy="396" r="4" fill="#263F93"/>
+  </g>
+
+  <!-- Back-left community member -->
+  <path fill="#263F93" d="M170 550c7-100 35-160 104-180 62-18 119 15 143 84l34 154-252 32-29-90Z"/>
+  <path fill="url(#shirt-blue)" d="M195 453c16-38 39-66 78-78l39 61 47-61c33 14 55 38 68 70l36 152-240 18-28-162Z"/>
+  <path fill="#E6A17F" d="M272 369c-28-7-47-33-45-67l3-46c2-42 33-67 70-61 38 6 59 38 53 78l-6 44c-5 34-32 58-65 53l-10-1Z"/>
+  <path fill="#263F93" d="M228 285c-16-47 8-99 57-111 39-10 85 12 96 53 8 30 1 57-7 75l-19-53-48-18c-18 21-46 37-77 39l-2 33-8-18Z"/>
+  <path fill="#D78E72" d="M268 365c18 20 48 27 72 16l-8 39c-23 23-58 20-76-5l12-50Z"/>
+  <path fill="#FFD166" d="m280 435 31 16-23 39-29-38 21-17Z"/>
+  <path fill="#F4F6FC" d="m305 452 33-19 35 33-28 84-56-20 16-78Z"/>
+  <path fill="#263F93" d="m288 519 56 26 45 93-186 18 2-66 83-71Z"/>
+
+  <!-- Back-right community member -->
+  <path fill="#263F93" d="M747 452c15-68 53-112 111-113 70-1 116 48 125 135l7 145-256 12 13-179Z"/>
+  <path fill="url(#shirt-coral)" d="M764 415c17-40 45-62 86-70l30 60 51-57c37 15 58 47 67 86l18 171-235 4-17-194Z"/>
+  <path fill="#8C503F" d="M836 366c-27-4-48-28-50-61l-3-47c-2-42 26-72 64-74 39-2 65 25 66 64l2 45c2 35-21 63-54 66l-25 7Z"/>
+  <path fill="#263F93" d="M787 283c-18-48 5-99 53-113 43-12 87 11 99 53l7 69-22-12-19-53c-18 20-47 31-87 30l-7 40-24-14Z"/>
+  <path fill="#774537" d="M814 357c20 17 45 20 69 8l-1 36c-18 25-51 28-73 7l5-51Z"/>
+  <path fill="#FFD166" d="m826 430 35-24 34 31-42 47-27-54Z"/>
+  <path fill="#FFF8E9" d="m861 406 35 22 15 82-56 12-29-67 35-49Z"/>
+  <path fill="#263F93" d="m855 513 56-3 72 84-235 20 31-71 76-30Z"/>
+
+  <!-- Front-left community member -->
+  <path fill="#E28B73" d="M342 630c-7-70 14-137 77-157 69-22 135 12 155 79l25 104-241 27-16-53Z"/>
+  <path fill="#FF886E" d="M360 536c19-43 50-61 96-66l38 57 42-49c37 17 55 46 63 84l14 94-230 25-23-145Z"/>
+  <path fill="#F2BB91" d="M434 456c-31-5-49-33-44-67l7-47c7-43 38-64 75-58 37 7 55 37 48 76l-7 42c-6 34-34 57-67 53l-12 1Z"/>
+  <path fill="#332A3F" d="M390 374c-13-57 18-105 74-110 50-5 81 30 78 79l-6 36-16-56-35-25c-22 23-54 38-91 35l-7 49-7-8Z"/>
+  <path fill="#E3A880" d="M425 451c18 19 47 25 73 12l-7 38c-26 20-58 14-73-14l7-36Z"/>
+  <path fill="#263F93" d="m452 518 37-28 38 40-34 80-52-43 11-49Z"/>
+  <path fill="#E9EEF9" d="m489 490 36-13 39 61-43 52-45-48 13-52Z"/>
+  <path fill="#263F93" d="m442 574 70 17 82 66-228 31 35-80 41-34Z"/>
+
+  <!-- Front-right community member -->
+  <path fill="#D29A77" d="M632 563c20-65 64-98 128-89 66 9 99 59 97 131l-7 102-234-3 16-141Z"/>
+  <path fill="#6078C3" d="M651 528c22-42 52-57 99-54l30 58 48-38c31 23 47 51 49 90l-8 111-230-11 12-156Z"/>
+  <path fill="#E8B894" d="M711 460c-30-10-43-40-33-72l14-45c13-41 48-57 83-43 35 14 47 48 33 84l-16 40c-14 32-45 47-76 35l-5 1Z"/>
+  <path fill="#362C3E" d="M683 378c-1-56 38-96 92-88 47 7 70 48 54 96l-15 32-4-59-29-35c-26 18-60 25-95 16l-17 43-6-5Z"/>
+  <path fill="#D5A584" d="M704 456c14 23 40 34 68 27l-17 35c-30 14-60 0-68-31l17-31Z"/>
+  <path fill="#FFD166" d="m744 511 37-17 29 44-50 47-39-45 23-29Z"/>
+  <path fill="#F1F4FC" d="m781 494 34-4 30 66-51 47-38-51 25-58Z"/>
+  <path fill="#263F93" d="m722 576 74 9 65 63-235-9 48-47 48-16Z"/>
+
+  <!-- Shared table and conversation -->
+  <path fill="#E5A77E" d="M441 582c40-39 97-56 162-56 74 0 129 19 169 56l-63 95H495l-54-95Z"/>
+  <ellipse cx="606" cy="639" fill="url(#table)" rx="265" ry="96"/>
+  <ellipse cx="606" cy="625" fill="#5571BF" rx="243" ry="72"/>
+  <path fill="#263F93" d="M431 659h355l-22 102H457l-26-102Z"/>
+  <path fill="#1D347F" d="M457 751h29v51h-29zm296 0h29v51h-29z"/>
+
+  <!-- Laptop, cups, notebook and hands -->
+  <path fill="#F5F7FD" d="m516 581 76-17 13 61-77 15-12-59Z"/>
+  <path stroke="#C9D3EE" stroke-linecap="round" stroke-width="4" d="m532 585 36-8m-31 22 47-10"/>
+  <path fill="#FFD166" d="M667 574h41v50h-41z"/>
+  <path fill="#FFF0C2" d="M707 584h9c12 0 12 21 0 21h-9" stroke="#FFF0C2" stroke-width="8"/>
+  <path fill="#263F93" d="m569 548 87-13 13 80-88 13-12-80Z"/>
+  <path fill="#8EA1DD" d="m578 556 70-11 9 60-70 11-9-60Z"/>
+  <path fill="#FFD166" d="m602 575 20-10 16 17-11 18-20-4-5-21Z"/>
+  <path fill="#F6A77D" d="M379 614c18-21 40-31 63-27 17 3 26 14 23 26-3 13-21 14-34 13l-21 30-31-42Z"/>
+  <path fill="#F6A77D" d="M755 605c18-23 37-35 58-35 17 0 28 9 27 22-1 13-19 17-32 18l-17 32-36-37Z"/>
+
+  <!-- Small community details -->
+  <g fill="#263F93">
+    <circle cx="356" cy="291" r="4"/>
+    <circle cx="833" cy="308" r="4"/>
+    <circle cx="922" cy="267" r="3"/>
+  </g>
+  <path stroke="#FF886E" stroke-linecap="round" stroke-width="6" d="m188 345 13 13m0-13-13 13"/>
+  <path stroke="#FFD166" stroke-linecap="round" stroke-width="6" d="m914 505 14 14m0-14-14 14"/>
+</svg>

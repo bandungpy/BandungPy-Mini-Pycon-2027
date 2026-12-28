@@ -6,7 +6,7 @@
       type="checkbox"
       aria-label="Toggle {{ todo.name }}"
       {{ 'checked' if todo.is_done }}
-      hx-post="/todo/{{ todo.id }}/toggle"
+      hx-post="/example/todo/{{ todo.id }}/toggle"
       hx-target="#todo-list"
       hx-swap="outerHTML"
     />
@@ -14,7 +14,7 @@
     <button
       class="todo-delete-button"
       aria-label="Delete {{ todo.name }}"
-      hx-post="/todo/{{ todo.id }}/delete"
+      hx-post="/example/todo/{{ todo.id }}/delete"
       hx-target="#todo-list"
       hx-swap="outerHTML"
     >✕</button>
