@@ -1,0 +1,7 @@
+.venv/
+**__pycache__**
+**.db
+.env
+opencode.json
+docker-compose.yml
+

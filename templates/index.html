@@ -1,0 +1,16 @@
+{% extends "layout/layout.html" %}
+
+{% block head %}
+  <title>Full Stack Python</title>
+  <link rel="stylesheet" href="/static/styles/styles.css" />
+  <link rel="stylesheet" href="/static/styles/index.css" />
+{% endblock %}
+
+{% block content %}
+<main class="home-main">
+  <h1>Full Stack Python Workshop</h1>
+  <p>A simple FastAPI + HTMX app.</p>
+  <a class="counter-link" href="/counter">Counter</a>
+  <a class="todo-link" href="/todo">Todo</a>
+</main>
+{% endblock %}

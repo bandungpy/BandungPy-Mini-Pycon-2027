@@ -1,0 +1,35 @@
+.home-main {
+  max-width: 640px;
+  margin: 64px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.counter-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 24px;
+  border: 2px solid var(--secondary-color);
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.counter-link:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.todo-link {
+  display: inline-block;
+  margin-top: 16px;
+  margin-left: 8px;
+  padding: 10px 24px;
+  border: 2px solid var(--secondary-color);
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.todo-link:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}

@@ -1,0 +1,23 @@
+<div id="counter" class="counter">
+  <span class="counter-value">{{ value }}</span>
+  <div class="counter-actions">
+    <button
+      class="counter-button"
+      hx-post="/counter/decrement?count={{ value }}"
+      hx-target="#counter"
+      hx-swap="outerHTML"
+    >-</button>
+    <button
+      class="counter-button"
+      hx-post="/counter/reset?count={{ value }}"
+      hx-target="#counter"
+      hx-swap="outerHTML"
+    >Reset</button>
+    <button
+      class="counter-button"
+      hx-post="/counter/increment?count={{ value }}"
+      hx-target="#counter"
+      hx-swap="outerHTML"
+    >+</button>
+  </div>
+</div>

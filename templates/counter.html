@@ -1,0 +1,14 @@
+{% extends "layout/layout.html" %}
+
+{% block head %}
+  <title>Counter — Full Stack Python</title>
+  <link rel="stylesheet" href="/static/styles/styles.css" />
+  <link rel="stylesheet" href="/static/styles/counter.css" />
+{% endblock %}
+
+{% block content %}
+<main class="counter-main">
+  <h1>Counter</h1>
+  {% include "partials/counter.html" %}
+</main>
+{% endblock %}

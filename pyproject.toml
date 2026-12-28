@@ -1,0 +1,33 @@
+[project]
+name = "bandungpy-mini-pycon"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.168.5",
+    "psycopg[binary]>=3.3.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "sqlmodel>=0.0.53",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
+
+[dependency-groups]
+dev = [
+    "pyrefly>=1.5.3",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.17.8",
+]

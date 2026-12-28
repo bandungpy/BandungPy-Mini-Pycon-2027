@@ -1,0 +1,25 @@
+<ul id="todo-list" class="todo-list">
+  {% for todo in todos %}
+  <li class="todo-item {{ 'todo-item-done' if todo.is_done }}">
+    <input
+      class="todo-checkbox"
+      type="checkbox"
+      aria-label="Toggle {{ todo.name }}"
+      {{ 'checked' if todo.is_done }}
+      hx-post="/todo/{{ todo.id }}/toggle"
+      hx-target="#todo-list"
+      hx-swap="outerHTML"
+    />
+    <span class="todo-name">{{ todo.name }}</span>
+    <button
+      class="todo-delete-button"
+      aria-label="Delete {{ todo.name }}"
+      hx-post="/todo/{{ todo.id }}/delete"
+      hx-target="#todo-list"
+      hx-swap="outerHTML"
+    >✕</button>
+  </li>
+  {% else %}
+  <li class="todo-empty">No todos yet. Add one above!</li>
+  {% endfor %}
+</ul>

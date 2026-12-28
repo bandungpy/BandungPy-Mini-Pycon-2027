@@ -1,0 +1,30 @@
+{% extends "layout/layout.html" %}
+
+{% block head %}
+  <title>Todo — Full Stack Python</title>
+  <link rel="stylesheet" href="/static/styles/styles.css" />
+  <link rel="stylesheet" href="/static/styles/todo.css" />
+{% endblock %}
+
+{% block content %}
+<main class="todo-main">
+  <h1>Todo</h1>
+  <form
+    class="todo-form"
+    hx-post="/todo/add"
+    hx-target="#todo-list"
+    hx-swap="outerHTML"
+  >
+    <input
+      class="todo-input"
+      type="text"
+      name="name"
+      placeholder="What needs to be done?"
+      required
+      maxlength="200"
+    />
+    <button class="todo-add-button" type="submit">Add</button>
+  </form>
+  {% include "partials/todo_list.html" %}
+</main>
+{% endblock %}
