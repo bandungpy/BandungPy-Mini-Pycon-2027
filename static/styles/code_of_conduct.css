@@ -14,7 +14,7 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 36px;
-  color: #64708e;
+  color: #cbd6ff;
   font-size: 12px;
   font-weight: 600;
   text-decoration: none;
@@ -45,7 +45,7 @@
 .coc-intro {
   max-width: 620px;
   margin: 17px 0 0;
-  color: var(--muted);
+  color: var(--secondary-color);
   font-size: 16px;
   line-height: 1.8;
 }
@@ -69,7 +69,7 @@
 
 .coc-card h2 {
   margin: 32px 0 10px;
-  color: var(--secondary-color);
+  color: var(--primary-color);
   font-family: var(--font-display);
   font-size: 23px;
   font-weight: 700;
@@ -101,7 +101,7 @@
 
 .coc-contact-icon {
   margin-right: 5px;
-  color: var(--secondary-color);
+  color: var(--primary-color);
   font-size: 17px;
 }
 
@@ -112,7 +112,7 @@
 }
 
 .coc-contact a {
-  color: var(--secondary-color);
+  color: var(--primary-color);
   font-size: 12px;
   font-weight: 700;
   text-decoration-thickness: 1px;

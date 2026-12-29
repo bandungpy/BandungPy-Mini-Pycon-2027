@@ -2,8 +2,8 @@
 Here what I want you to prepare before starting the project
 
 ## Color Pallete
-- primary: #ffffff
-- secondary: #263F93
+- primary: #000A78
+- secondary: #ffffff
 - font-family: "Space Grotesk", sans-serif;
 
 

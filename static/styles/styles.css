@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --primary-color: #ffffff;
-  --secondary-color: #263f93;
+  --primary-color: #000A78;
+  --secondary-color: #ffffff;
   --navy-deep: #182b68;
   --ink: #17234a;
   --muted: #64708e;
@@ -20,7 +20,7 @@
 html {
   scroll-behavior: smooth;
   background: var(--primary-color);
-  color: var(--ink);
+  color: var(--secondary-color);
 }
 
 body {
@@ -64,8 +64,8 @@ a:focus-visible {
   min-height: 84px;
   margin: 0;
   padding-inline: max(32px, calc((100% - 1200px) / 2));
-  background: rgb(255 255 255 / 96%);
-  border-bottom: 1px solid rgb(38 63 147 / 9%);
+  background: var(--primary-color);
+  border-bottom: 1px solid rgb(255 255 255 / 15%);
   backdrop-filter: blur(14px);
 }
 
@@ -85,7 +85,7 @@ a:focus-visible {
 }
 
 .brand-name span {
-  color: #647bc5;
+  color: var(--sunshine);
 }
 
 .site-nav {
@@ -108,7 +108,7 @@ a:focus-visible {
 }
 
 .site-nav a {
-  color: #455275;
+  color: #d6def7;
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
@@ -125,10 +125,10 @@ a:focus-visible {
   height: 42px;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid #dfe5f2;
+  border: 1px solid var(--sunshine);
   border-radius: 50%;
-  background: white;
-  color: var(--secondary-color);
+  background: var(--sunshine);
+  color: #000000;
   cursor: pointer;
   font-family: var(--font-display);
   font-size: 12px;
@@ -140,9 +140,9 @@ a:focus-visible {
 }
 
 .language-toggle:hover {
-  border-color: var(--secondary-color);
-  background: var(--secondary-color);
-  color: white;
+  border-color: var(--sunshine);
+  background: #ffdd8a;
+  color: #000000;
 }
 
 .content-width {
@@ -164,7 +164,7 @@ a:focus-visible {
 
 .site-footer p {
   margin: 0;
-  color: #77819b;
+  color: #cbd6ff;
   font-size: 13px;
   font-weight: 600;
 }
@@ -187,7 +187,7 @@ a:focus-visible {
     gap: 0;
     margin-left: 0;
     padding: 8px 0 0;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid rgb(255 255 255 / 20%);
   }
 
   .site-header.menu-open .site-nav {
@@ -197,7 +197,7 @@ a:focus-visible {
   .site-nav a {
     width: 100%;
     padding: 11px 8px;
-    border-bottom: 1px solid rgb(38 63 147 / 7%);
+    border-bottom: 1px solid rgb(255 255 255 / 12%);
   }
 
   .header-actions {
@@ -212,9 +212,9 @@ a:focus-visible {
     align-content: center;
     justify-items: center;
     gap: 4px;
-    border: 1px solid #dfe5f2;
+    border: 1px solid rgb(255 255 255 / 35%);
     border-radius: 50%;
-    background: white;
+    background: transparent;
     cursor: pointer;
   }
 

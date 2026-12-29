@@ -4,8 +4,8 @@
 both bahasa and english (add toggle Language)
 
 ## Based Color
-- primary: #ffffff
-- secondary: #263F93
+- primary: #263F93
+- secondary: #ffffff
 - font-family: can you search font that suite that color
 
 ## Database
