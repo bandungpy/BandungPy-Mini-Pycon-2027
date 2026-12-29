@@ -17,10 +17,10 @@ COC: list[CoCMultiLang] = [
     {
         "section": "",
         "en": [
-            "A code of conduct is a set of rules outlining the norms, rules, and responsibilities of, and or proper practices for an individual. By attending PyCon ID 2026, you agree with the Code of Conduct.",
+            "A code of conduct is a set of rules outlining the norms, rules, and responsibilities of, and or proper practices for an individual. By attending BandungPy Mini Pycon 2027, you agree with the Code of Conduct.",
         ],
         "id": [
-            "Kode etik adalah seperangkat aturan yang menjelaskan norma, tanggung jawab, dan perilaku yang diharapkan dari setiap individu. Dengan menghadiri PyCon ID 2026, Anda menyetujui Kode Etik ini.",
+            "Kode etik adalah seperangkat aturan yang menjelaskan norma, tanggung jawab, dan perilaku yang diharapkan dari setiap individu. Dengan menghadiri BandungPy Mini Pycon 2027, Anda menyetujui Kode Etik ini.",
         ],
     },
     {
