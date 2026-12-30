@@ -30,6 +30,9 @@ def test_homepage_has_navigation_and_contacts() -> None:
     assert "Location & Venue" in response.text
     assert "Call for Speaker" in response.text
     assert "Talk Format" in response.text
+    assert "Buy Ticket" in response.text
+    assert 'href="/#tickets"' in response.text
+    assert 'id="tickets"' in response.text
     assert "Contacts" in response.text
     assert "Venue coming soon" in response.text
     assert 'class="footer-brand"' not in response.text
