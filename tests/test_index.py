@@ -30,6 +30,14 @@ def test_homepage_has_navigation_and_contacts() -> None:
     assert "Location & Venue" in response.text
     assert "Call for Speaker" in response.text
     assert "Talk Format" in response.text
+    assert "Call for Sponsor" in response.text
+    assert 'href="/#sponsors"' in response.text
+    assert 'id="sponsors"' in response.text
+    assert (
+        'href="mailto:bandungpy@gmail.com?subject=Sponsorship%20BandungPy%20Mini%20Pycon%202027"'
+        in response.text
+    )
+    assert "Become a sponsor" in response.text
     assert "Buy Ticket" in response.text
     assert 'href="/#tickets"' in response.text
     assert 'id="tickets"' in response.text
